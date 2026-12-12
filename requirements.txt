@@ -1,0 +1,9 @@
+openai>=1.40
+mcp>=2.0
+httpx>=0.27
+langgraph>=1.0
+langchain>=1.0
+langchain-openai
+openai-agents
+claude-agent-sdk
+jupyter
